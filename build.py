@@ -215,7 +215,7 @@ def category_pages(data: dict) -> dict:
             '        <p class="empty">Pronto agregaremos proyectos en esta categoría.</p>'
         nxt = by_id[c["next"]]
         values = {
-            "TITLE": f'{c["name"]} en Quetzaltenango | Proyectos | Sensaciones',
+            "TITLE": f'{c["name"]} | Proyectos | Sensaciones Arquitectura',
             "META": meta_description(c["description"]),
             "NAME": c["name"],
             "ID": c["id"],
