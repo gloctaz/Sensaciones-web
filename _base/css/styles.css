@@ -156,7 +156,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .hero-loc { font-size: 13px; font-weight: 500; letter-spacing: 0.4em; text-transform: uppercase; }
 
 /* ---------- Servicios ---------- */
-.svc-big { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.svc-big { display: grid; grid-template-columns: 1fr 1fr; gap: 72px 24px; }
 .svc-big article { display: flex; flex-direction: column; }
 .svc-photo { aspect-ratio: 628 / 400; border-radius: 12px; overflow: hidden; margin-bottom: 28px; }
 .svc-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s var(--ease); }
@@ -164,14 +164,11 @@ h1, h2, h3, h4, p { margin: 0; }
 .svc-num { font-family: var(--font-num, var(--font-display)); font-weight: var(--d-num-weight); font-size: calc(var(--d-scale) * 44px); line-height: 1; letter-spacing: 0.02em; margin-bottom: 20px; }
 .svc-name { font-family: var(--font-display); font-weight: 500; letter-spacing: var(--d-h3-track); text-transform: uppercase; font-size: calc(var(--d-scale) * 19px); line-height: 1.3; margin-bottom: 18px; }
 .svc-desc { color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 600px; }
-.svc-foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 24px; flex-wrap: wrap; }
+.svc-list { list-style: none; margin: 0; padding: 0; color: var(--muted); font-size: 16px; line-height: 1.5; max-width: 600px; }
+.svc-list li { position: relative; padding: 7px 0 7px 22px; }
+.svc-list li::before { content: ""; position: absolute; left: 2px; top: calc(7px + 0.75em - 3px); width: 6px; height: 6px; border-radius: 999px; background: var(--accent, currentColor); opacity: 0.85; }
+.svc-foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: auto; padding-top: 28px; flex-wrap: wrap; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; }
-.svc-small { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; margin-top: 56px; }
-.svc { display: flex; gap: 24px; padding: 28px 0 32px; border-top: 1px solid var(--line); }
-.svc .ic { width: 28px; height: 28px; margin-top: 2px; stroke-width: 1.5; }
-.svc-n { font-size: 13px; font-weight: 500; letter-spacing: 0.2em; color: var(--muted); margin-bottom: 6px; }
-.svc h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; line-height: 1.3; }
-.svc p { font-size: 15px; color: var(--muted); }
 
 /* ---------- Proyectos (inicio) ---------- */
 .bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 24px; }
@@ -488,7 +485,6 @@ h1, h2, h3, h4, p { margin: 0; }
   .hero-loc { display: none; }
   .section-head, .section-head.center { flex-direction: column; align-items: flex-start; gap: 20px; margin-bottom: 32px; }
   .svc-big { grid-template-columns: 1fr; gap: 48px; }
-  .svc-small { grid-template-columns: 1fr; }
   .bento { grid-template-columns: 1fr; gap: 16px; }
   .tile:nth-child(n) { grid-column: auto; min-height: 320px; }
   .tile:nth-child(1) { min-height: 380px; }
