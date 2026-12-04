@@ -363,9 +363,12 @@ def patch_jsonld(text: str, conf: dict) -> str:
     dom = conf["dominio"]
     if dom:
         d["url"] = dom + "/"
-        d["image"] = f"{dom}/{d['image']}"
+        for k in ("image", "logo"):
+            if k in d:
+                d[k] = f"{dom}/{d[k]}"
     else:
-        d.pop("image", None)  # una dirección de imagen relativa no es válida en datos estructurados
+        for k in ("image", "logo"):
+            d.pop(k, None)  # una dirección de imagen relativa no es válida en datos estructurados
     if conf["whatsapp"]:
         d["telephone"] = "+" + conf["whatsapp"]
     if conf["correo"]:
