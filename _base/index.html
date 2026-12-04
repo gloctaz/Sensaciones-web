@@ -49,11 +49,10 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
       <ul class="nav-links" id="menu">
         <li><a href="#servicios">Servicios</a></li>
-        <li><a href="proyectos.html">Proyectos</a></li>
-        <li><a href="#antes-despues">Antes y después</a></li>
-        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#proceso">Cómo trabajamos</a></li>
         <li><a href="#contacto">Contacto</a></li>
-        <li><a class="btn btn-light btn-sm" data-wa="general" href="#contacto">Cotizar <svg class="ic ic-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></a></li>
+        <li><a class="btn btn-light btn-sm" data-wa="general" href="#contacto">Cotiza tu proyecto <svg class="ic ic-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></a></li>
       </ul>
     </nav>
 
@@ -132,37 +131,35 @@
         <a class="tile reveal" style="--i:1" href="proyectos-remodelaciones.html"><img src="img/sala-remodelada.jpg" alt="Sala de estar renovada con panel de madera iluminado" loading="lazy"><div class="tile-body"><div><h3>Remodelaciones</h3><p>Antes y después</p></div><span class="tile-arrow"><svg class="ic" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></div></a>
         <a class="tile reveal" style="--i:2" href="proyectos-levantamiento-con-dron.html"><img src="img/dron-terreno.jpg" alt="Vista aérea de un terreno rodeado de montañas" loading="lazy"><div class="tile-body"><div><h3>Levantamiento con dron</h3><p>Medición de terrenos y tomas aéreas</p></div><span class="tile-arrow"><svg class="ic" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></div></a>
       </div>
-    </section>
-
-    <!-- ===== Antes y después ===== -->
-    <section class="card" id="antes-despues" aria-labelledby="t-antes">
-      <div class="ba">
-        <div class="ba-info reveal">
-          <h2 class="t-display t-h2-md" id="t-antes">Antes y<br>después</h2>
-          <p class="ba-area">El área renovada es de <span id="ba-area">00</span> m²</p>
-          <dl class="ba-table" id="ba-table">
-            <div class="ba-row"><dt>Proyecto</dt><dd data-k="project">Nombre del proyecto</dd></div>
-            <div class="ba-row"><dt>Tipo</dt><dd data-k="type">Local comercial</dd></div>
-            <div class="ba-row"><dt>Ubicación</dt><dd data-k="place">Quetzaltenango</dd></div>
-            <div class="ba-row"><dt>Servicios</dt><dd data-k="services">Remodelación, pintura y acabados</dd></div>
-            <div class="ba-row"><dt>Tiempo de obra</dt><dd data-k="time">0 semanas</dd></div>
-            <div class="ba-row"><dt>Año</dt><dd data-k="year">2026</dd></div>
-          </dl>
-          <div class="ba-nav">
-            <span id="ba-count" aria-live="polite">01 / 02</span>
-            <button type="button" id="ba-prev" aria-label="Proyecto anterior"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
-            <button type="button" id="ba-next" aria-label="Proyecto siguiente"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      <div class="ba-block" id="antes-despues" role="group" aria-labelledby="t-antes">
+        <div class="ba">
+          <div class="ba-info reveal">
+            <h3 class="t-display t-h2-md" id="t-antes">Antes y<br>después</h3>
+            <p class="ba-area">El área renovada es de <span id="ba-area">00</span> m²</p>
+            <dl class="ba-table" id="ba-table">
+              <div class="ba-row"><dt>Proyecto</dt><dd data-k="project">Nombre del proyecto</dd></div>
+              <div class="ba-row"><dt>Tipo</dt><dd data-k="type">Local comercial</dd></div>
+              <div class="ba-row"><dt>Ubicación</dt><dd data-k="place">Quetzaltenango</dd></div>
+              <div class="ba-row"><dt>Servicios</dt><dd data-k="services">Remodelación, pintura y acabados</dd></div>
+              <div class="ba-row"><dt>Tiempo de obra</dt><dd data-k="time">0 semanas</dd></div>
+              <div class="ba-row"><dt>Año</dt><dd data-k="year">2026</dd></div>
+            </dl>
+            <div class="ba-nav">
+              <span id="ba-count" aria-live="polite">01 / 02</span>
+              <button type="button" id="ba-prev" aria-label="Proyecto anterior"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+              <button type="button" id="ba-next" aria-label="Proyecto siguiente"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            </div>
           </div>
-        </div>
-        <div class="reveal" style="--i:1">
-          <div class="slider" id="slider">
-            <img class="before" id="ba-before" src="img/antes-1.jpg" alt="Local vacío con piso de madera antes de la remodelación" width="1568" height="1200">
-            <img class="after" id="ba-after" src="img/despues-1.jpg" alt="Render de la óptica terminada con mural y sillas amarillas" width="1568" height="1200">
-            <span class="slider-tag l">ANTES</span><span class="slider-tag r">DESPUÉS</span>
-            <div class="slider-line"></div>
-            <button class="slider-handle" id="ba-handle" type="button" role="slider" aria-label="Comparar antes y después" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-orientation="horizontal"><svg class="ic" aria-hidden="true"><use href="#i-chevrons-lr"/></svg></button>
+          <div class="reveal" style="--i:1">
+            <div class="slider" id="slider">
+              <img class="before" id="ba-before" src="img/antes-1.jpg" alt="Local vacío con piso de madera antes de la remodelación" width="1568" height="1200">
+              <img class="after" id="ba-after" src="img/despues-1.jpg" alt="Render de la óptica terminada con mural y sillas amarillas" width="1568" height="1200">
+              <span class="slider-tag l">ANTES</span><span class="slider-tag r">DESPUÉS</span>
+              <div class="slider-line"></div>
+              <button class="slider-handle" id="ba-handle" type="button" role="slider" aria-label="Comparar antes y después" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-orientation="horizontal"><svg class="ic" aria-hidden="true"><use href="#i-chevrons-lr"/></svg></button>
+            </div>
+            <p class="ba-hint"><svg class="ic" aria-hidden="true"><use href="#i-hand"/></svg>Arrastra la línea para comparar · también funciona con las flechas del teclado</p>
           </div>
-          <p class="ba-hint"><svg class="ic" aria-hidden="true"><use href="#i-hand"/></svg>Arrastra la línea para comparar · también funciona con las flechas del teclado</p>
         </div>
       </div>
     </section>

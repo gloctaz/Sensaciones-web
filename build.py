@@ -60,7 +60,7 @@ Abre `index.html` con doble clic (o sirve la carpeta con cualquier servidor est�
 Las tipografías se cargan desde Google Fonts, así que hace falta internet la primera vez.
 
 ## Páginas
-- `index.html` — inicio: portada, servicios, proyectos, antes y después, proceso, opiniones, preguntas y cotización.
+- `index.html` — inicio: portada, servicios, proyectos (con el antes y después), cómo trabajamos, opiniones, preguntas y cotización.
 - `proyectos.html` — selector de categorías a pantalla completa (acordeón diagonal).
 - Una página por categoría, con su propio título y descripción para Google:
 {paginas}

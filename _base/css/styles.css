@@ -190,6 +190,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .tile:hover .tile-arrow, .tile:focus-visible .tile-arrow { background: var(--text); color: var(--ink); transform: rotate(45deg); }
 
 /* ---------- Antes y después ---------- */
+.ba-block { margin-top: calc(var(--pad-y) + 24px); }
 .ba { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 784px); gap: 56px; align-items: stretch; }
 .ba-info { display: flex; flex-direction: column; }
 .ba-area { margin-top: 20px; font-size: 17px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.02em; }

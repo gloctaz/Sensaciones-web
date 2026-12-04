@@ -179,7 +179,7 @@ window.SENSACIONES = {
       slug: "optica-antes-y-despues", cat: "remodelaciones", name: "Óptica: antes y después",
       type: "Remodelación de local comercial", place: "Quetzaltenango", year: "2026",
       area: "00 m²", services: "Remodelación, pintura y acabados",
-      did: "De un local vacío a una óptica con exhibidores, mostrador y un mural que le da personalidad. Mira la comparación en la sección Antes y después.",
+      did: "De un local vacío a una óptica con exhibidores, mostrador y un mural que le da personalidad. Mira la comparación de antes y después en la sección Proyectos del inicio.",
       images: [["img/optica-render.jpg", "Render de una óptica con mural y sillas amarillas"]]
     },
     {
