@@ -2,7 +2,7 @@
 
 Uso:  python build.py      (necesita Node.js para leer js/data.js)
 
-Por cada tipografía (propuesta / cliente) genera DOS zips:
+Con la tipografía del cliente (Cinzel + Montserrat) genera DOS zips:
   sensaciones-<v>.zip             BORRADOR para revisar: con noindex, avisos y LEEME.
   sensaciones-<v>-publicar.zip    FINAL para subir al hosting: index.html queda en la raíz del zip.
 
@@ -36,13 +36,6 @@ PRECONNECT = (
 )
 
 VARIANTS = {
-    "propuesta": {
-        "nombre": "PROPUESTA",
-        "fuentes": "Unbounded (títulos) + Archivo (texto)",
-        "link": "https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300..700;1,300..700"
-                "&family=Unbounded:wght@200..700&display=swap",
-        "nota": "Es la tipografía del diseño original de Pencil: ancha y moderna.",
-    },
     "cliente": {
         "nombre": "CLIENTE",
         "fuentes": "Cinzel (títulos) + Montserrat (texto)",

@@ -1,14 +1,9 @@
 # Cómo publicar la web de Sensaciones
 
 ## Qué zip usar
-Elige **uno** de los dos (solo cambia la tipografía):
+Se usa la versión del cliente (Cinzel + Montserrat, cercana a su marca): **`sensaciones-cliente-publicar.zip`**.
 
-| Zip | Tipografías |
-|---|---|
-| `sensaciones-propuesta-publicar.zip` | Unbounded + Archivo (la del diseño original) |
-| `sensaciones-cliente-publicar.zip` | Cinzel + Montserrat (cercana a la marca del cliente) |
-
-Los zips **sin** `-publicar` son borradores para revisar: tienen `noindex` (Google no los muestra) y avisos internos.
+El zip **sin** `-publicar` son borradores para revisar: tienen `noindex` (Google no los muestra) y avisos internos.
 No los subas como sitio definitivo.
 
 ## Antes de subirlo: lo que falta
@@ -51,4 +46,4 @@ Cada hosting usa el suyo e ignora el otro. Si al subirlo en cPanel aparece «Err
 
 ## Cambiar proyectos o fotos más adelante
 Edita `_base/js/data.js` (textos y fotos de cada proyecto), copia las fotos nuevas a `_base/img/` (JPG, unos 1568 px de ancho)
-y corre `python build.py`. Se regeneran los cuatro zips y las páginas de cada categoría.
+y corre `python build.py`. Se regeneran los dos zips y las páginas de cada categoría.
