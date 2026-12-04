@@ -19,7 +19,7 @@ Estos datos solo los tiene el cliente. Se escriben en `publicar.json` y se vuelv
 | Facebook (dirección completa) | `facebook` | Se omite el icono del pie. |
 | Reseñas reales de Google | pedírselas a quien arma la web | Se omite la sección de opiniones (las preguntas frecuentes sí salen). |
 
-También hay que **validar con el cliente** el proceso de avalúo (pestaña de «Cómo trabajamos») y las respuestas de preguntas frecuentes.
+También hay que **validar con el cliente** las respuestas de preguntas frecuentes.
 
 `"indexar": false` en `publicar.json` oculta el sitio de Google: sirve para subir una demo antes de que el contenido sea real.
 

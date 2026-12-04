@@ -235,6 +235,54 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿En qué lugares ofrecen sus servicios?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sensaciones Arquitectura está en Quetzaltenango y atiende proyectos en toda Guatemala. Si estás en otro departamento, escríbenos y lo coordinamos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo puedo solicitar una cotización?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Escríbenos por WhatsApp con el botón «Cotiza tu proyecto» o usa el formulario de contacto. Cuéntanos qué necesitas y te respondemos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Realizan avalúos comerciales de propiedades?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Realizamos avalúos comerciales de bienes inmuebles para que conozcas el valor real de tu propiedad en una compra, venta o inversión."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo contratar únicamente un servicio específico?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Puedes contratar solo lo que necesitas, por ejemplo planos, una remodelación, un avalúo o tomas con dron."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Realizan diseño arquitectónico y remodelaciones en Guatemala?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Diseñamos viviendas y comercios, y renovamos espacios con planos, renders 3D, interiorismo, pintura y acabados."
+        }
+      }
+    ]
+  }
+  </script>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -352,7 +400,6 @@
               <div class="ba-row"><dt>Tipo</dt><dd data-k="type">Local comercial</dd></div>
               <div class="ba-row"><dt>Ubicación</dt><dd data-k="place">Quetzaltenango</dd></div>
               <div class="ba-row"><dt>Servicios</dt><dd data-k="services">Remodelación, pintura y acabados</dd></div>
-              <div class="ba-row"><dt>Tiempo de obra</dt><dd data-k="time">0 semanas</dd></div>
               <div class="ba-row"><dt>Año</dt><dd data-k="year">2026</dd></div>
             </dl>
             <div class="ba-nav">
@@ -380,30 +427,17 @@
       <div class="proc-head reveal">
         <div>
           <h2 class="t-display t-h2" id="t-proceso">Cómo trabajamos</h2>
-          <p>Sabes qué pasa en cada paso y qué recibes antes de seguir al siguiente.</p>
-        </div>
-        <div class="seg" role="tablist" aria-label="Tipo de servicio">
-          <button type="button" role="tab" id="tab-diseno" aria-selected="true" aria-controls="steps-diseno">Diseño y remodelación</button>
-          <button type="button" role="tab" id="tab-avaluo" aria-selected="false" aria-controls="steps-avaluo" tabindex="-1">Avalúo</button>
+          <p>Sabes qué pasa en cada etapa, desde tu primera idea hasta la entrega.</p>
         </div>
       </div>
 
-      <ol class="steps" id="steps-diseno" role="tabpanel" aria-labelledby="tab-diseno">
-        <li class="step"><p class="step-n">01</p><h3>Conversación</h3><p>Nos cuentas tu idea por WhatsApp o en una reunión.</p><div class="step-get"><span>RECIBES</span><strong>Orientación y siguientes pasos</strong></div></li>
-        <li class="step"><p class="step-n">02</p><h3>Visita y medición</h3><p>Visitamos el lugar y tomamos medidas, con dron si hace falta.</p><div class="step-get"><span>RECIBES</span><strong>Levantamiento del espacio</strong></div></li>
-        <li class="step"><p class="step-n">03</p><h3>Propuesta</h3><p>Concepto, planos y renders para ver el resultado antes de construir.</p><div class="step-get"><span>RECIBES</span><strong>Planos y renders</strong></div></li>
-        <li class="step"><p class="step-n">04</p><h3>Cotización</h3><p>Alcance, tiempos y precio por escrito antes de empezar.</p><div class="step-get"><span>RECIBES</span><strong>Cotización detallada</strong></div></li>
-        <li class="step"><p class="step-n">05</p><h3>Ejecución y entrega</h3><p>Remodelamos, pintamos y rotulamos hasta entregarte el espacio.</p><div class="step-get"><span>RECIBES</span><strong>Tu espacio terminado</strong></div></li>
+      <ol class="steps">
+        <li class="step reveal" style="--i:0"><p class="step-n">01</p><h3>Cuéntanos qué necesitas</h3><p>Escríbenos por WhatsApp o agenda una reunión y cuéntanos tu idea, tu espacio y lo que quieres lograr.</p></li>
+        <li class="step reveal" style="--i:1"><p class="step-n">02</p><h3>Evaluamos tu proyecto</h3><p>Analizamos tu espacio, tus necesidades y el alcance del trabajo, con visita al lugar cuando el servicio lo requiere.</p></li>
+        <li class="step reveal" style="--i:2"><p class="step-n">03</p><h3>Propuesta y cotización</h3><p>Te presentamos una propuesta clara, con alcance, tiempos y costo por escrito antes de empezar.</p></li>
+        <li class="step reveal" style="--i:3"><p class="step-n">04</p><h3>Desarrollo y entrega</h3><p>Desarrollamos el servicio contratado y te lo entregamos terminado, con seguimiento en cada etapa.</p></li>
       </ol>
-
-      <!-- POR VALIDAR con el cliente: pasos del proceso de avalúo -->
-      <ol class="steps" id="steps-avaluo" role="tabpanel" aria-labelledby="tab-avaluo" hidden>
-        <li class="step"><p class="step-n">01</p><h3>Solicitud</h3><p>Nos cuentas qué inmueble es y para qué necesitas el avalúo.</p><div class="step-get"><span>RECIBES</span><strong>Orientación y siguientes pasos</strong></div></li>
-        <li class="step"><p class="step-n">02</p><h3>Datos del inmueble</h3><p>Nos compartes ubicación, medidas y los documentos que tengas a la mano.</p><div class="step-get"><span>RECIBES</span><strong>Lista de lo que necesitamos</strong></div></li>
-        <li class="step"><p class="step-n">03</p><h3>Visita de inspección</h3><p>Visitamos el inmueble, tomamos medidas y fotografías.</p><div class="step-get"><span>RECIBES</span><strong>Inspección del inmueble</strong></div></li>
-        <li class="step"><p class="step-n">04</p><h3>Análisis del valor</h3><p>Comparamos con propiedades similares de la zona y revisamos el estado del inmueble.</p><div class="step-get"><span>RECIBES</span><strong>Valor con su respaldo</strong></div></li>
-        <li class="step"><p class="step-n">05</p><h3>Informe</h3><p>Te entregamos el informe del avalúo por escrito.</p><div class="step-get"><span>RECIBES</span><strong>Informe de avalúo</strong></div></li>
-      </ol>
+      <p class="proc-note reveal">Nota: el proceso puede variar según el servicio contratado.</p>
     </section>
 
     <!-- ===== Opiniones y preguntas ===== -->
@@ -428,11 +462,11 @@
         </div>
         <!-- POR VALIDAR: respuestas con el cliente -->
         <div class="faq reveal" id="faq" style="--i:1">
-          <div class="faq-item open"><h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="a1" id="q1">¿Cuánto cuesta un avalúo de una casa? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a1" role="region" aria-labelledby="q1"><div><p>Depende del tipo de inmueble, su tamaño y para qué lo necesitas. Envíanos esos datos por WhatsApp y te damos el precio exacto.</p></div></div></div>
-          <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a2" id="q2">¿Para qué sirve un avalúo? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a2" role="region" aria-labelledby="q2"><div><p>Para conocer el valor real de una propiedad y decidir con seguridad si comprar, vender o invertir, con el respaldo de una asesoría profesional.</p></div></div></div>
-          <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a3" id="q3">¿Cuánto tarda una remodelación? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a3" role="region" aria-labelledby="q3"><div><p>Depende del tamaño y del alcance. Después de visitar el espacio te entregamos por escrito el tiempo estimado junto con la cotización.</p></div></div></div>
-          <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a4" id="q4">¿Hacen planos para trámites municipales? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a4" role="region" aria-labelledby="q4"><div><p>Hacemos planos arquitectónicos. Escríbenos con los datos de tu terreno y te confirmamos qué necesita tu caso.</p></div></div></div>
-          <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a5" id="q5">¿Trabajan fuera de Quetzaltenango? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a5" role="region" aria-labelledby="q5"><div><p>Atendemos proyectos en Quetzaltenango y municipios cercanos. Cuéntanos dónde está tu proyecto y te confirmamos.</p></div></div></div>
+          <div class="faq-item open"><h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="a1" id="q1">¿En qué lugares ofrecen sus servicios? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a1" role="region" aria-labelledby="q1"><div><p>Sensaciones Arquitectura está en Quetzaltenango y atiende proyectos en toda Guatemala. Si estás en otro departamento, escríbenos y lo coordinamos.</p></div></div></div>
+          <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a2" id="q2">¿Cómo puedo solicitar una cotización? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a2" role="region" aria-labelledby="q2"><div><p>Escríbenos por WhatsApp con el botón «Cotiza tu proyecto» o usa el formulario de contacto. Cuéntanos qué necesitas y te respondemos.</p></div></div></div>
+          <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a3" id="q3">¿Realizan avalúos comerciales de propiedades? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a3" role="region" aria-labelledby="q3"><div><p>Sí. Realizamos avalúos comerciales de bienes inmuebles para que conozcas el valor real de tu propiedad en una compra, venta o inversión.</p></div></div></div>
+          <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a4" id="q4">¿Puedo contratar únicamente un servicio específico? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a4" role="region" aria-labelledby="q4"><div><p>Sí. Puedes contratar solo lo que necesitas, por ejemplo planos, una remodelación, un avalúo o tomas con dron.</p></div></div></div>
+          <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a5" id="q5">¿Realizan diseño arquitectónico y remodelaciones en Guatemala? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a5" role="region" aria-labelledby="q5"><div><p>Sí. Diseñamos viviendas y comercios, y renovamos espacios con planos, renders 3D, interiorismo, pintura y acabados.</p></div></div></div>
         </div>
       </div>
     </section>

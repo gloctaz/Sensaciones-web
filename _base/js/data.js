@@ -234,14 +234,14 @@ window.SENSACIONES = {
       beforeAlt: "Local vacío con piso de madera antes de la remodelación",
       afterAlt: "Render de la óptica terminada con mural y sillas amarillas",
       area: "00", project: "Nombre del proyecto", type: "Local comercial", place: "Quetzaltenango",
-      services: "Remodelación, pintura y acabados", time: "0 semanas", year: "2026"
+      services: "Remodelación, pintura y acabados", year: "2026"
     },
     {
       before: "img/antes-2.jpg", after: "img/despues-2.jpg",
       beforeAlt: "Local comercial deteriorado antes de la remodelación",
       afterAlt: "Local comercial renovado con exhibidor de madera",
       area: "00", project: "Ejemplo de muestra", type: "Local comercial", place: "Quetzaltenango",
-      services: "Remodelación y diseño comercial", time: "0 semanas", year: "2026"
+      services: "Remodelación y diseño comercial", year: "2026"
     }
   ],
 

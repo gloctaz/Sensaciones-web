@@ -81,7 +81,7 @@ vuelve a generar las páginas con `python build.py` (en la carpeta del código f
 ## Por validar con el cliente
 - Número de WhatsApp, correo y Facebook (`js/data.js` y enlace de Facebook en el pie).
 - Nombres, datos y fotos reales de los proyectos; datos del antes/después.
-- Proceso de **avalúo** (pestaña en «Cómo trabajamos») y respuestas de **preguntas frecuentes**.
+- Respuestas de **preguntas frecuentes**.
 - Reseñas reales de Google y la calificación (hoy dice «★ 0.0»).
 - Credenciales que se puedan mostrar (colegiado, valuador autorizado).
 
@@ -622,7 +622,7 @@ def print_pendientes(conf: dict) -> None:
     if not conf["facebook"]:
         items.append("FALTA    Facebook: se omitió el icono del pie.")
     items.append("FALTA    Reseñas: se omitió la sección de opiniones porque aún no hay reseñas reales.")
-    items.append("VALIDAR  Con el cliente: proceso de avalúo y respuestas de preguntas frecuentes.")
+    items.append("VALIDAR  Con el cliente: respuestas de preguntas frecuentes.")
     if not conf["indexar"]:
         items.append("AVISO    indexar = false: el sitio queda oculto para Google (robots.txt y noindex).")
     print("\nPendientes antes de publicar de verdad (se llenan en publicar.json):")

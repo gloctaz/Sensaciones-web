@@ -90,31 +90,6 @@
     });
   });
 
-  /* ---------- Cómo trabajamos: pestañas ---------- */
-  var tabs = $$(".seg [role=tab]");
-  if (tabs.length) {
-    var selectTab = function (tab, focus) {
-      tabs.forEach(function (t) {
-        var on = t === tab;
-        t.setAttribute("aria-selected", on ? "true" : "false");
-        t.tabIndex = on ? 0 : -1;
-        var panel = document.getElementById(t.getAttribute("aria-controls"));
-        panel.hidden = !on;
-        if (on) { panel.classList.remove("fade"); void panel.offsetWidth; panel.classList.add("fade"); }
-      });
-      if (focus) tab.focus();
-    };
-    tabs.forEach(function (t, i) {
-      t.addEventListener("click", function () { selectTab(t); });
-      t.addEventListener("keydown", function (e) {
-        if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
-          e.preventDefault();
-          selectTab(tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length], true);
-        }
-      });
-    });
-  }
-
   /* ---------- Antes y después ---------- */
   var slider = $("#slider");
   if (slider) {
