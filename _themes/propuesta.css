@@ -1,0 +1,19 @@
+/* ==========================================================================
+   Versión PROPUESTA — títulos en Unbounded (ancha, moderna) + texto en Archivo.
+   Es la tipografía que se usó en el diseño original de Pencil.
+   ========================================================================== */
+:root {
+  --font-display: "Unbounded", system-ui, sans-serif;
+  --font-body: "Archivo", system-ui, sans-serif;
+
+  --d-weight: 600;       /* peso de los títulos */
+  --d-track: -0.015em;   /* espaciado entre letras de los títulos */
+  --d-lh: 1.05;
+  --d-scale: 1;          /* escala general de los títulos */
+  --d-num-weight: 300;   /* números grandes (01, 02…) */
+  --d-h3-weight: 600;    /* nombre del proyecto en la ficha */
+  --d-h3-track: 0;
+  --hero-em: 8.97;       /* ancho de «SENSACIONES» en em, para que quepa siempre */
+  --hero-track: -0.02em;
+  --hero-weight: 600;
+}

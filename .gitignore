@@ -1,0 +1,6 @@
+# Se regeneran con `python build.py`
+dist/
+*.zip
+__pycache__/
+*.pyc
+_t.html

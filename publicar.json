@@ -1,0 +1,9 @@
+{
+  "_ayuda": "Datos reales para la versión final (zips -publicar). Déjalos vacíos si aún no los tienes: el sitio se genera igual, sin esos elementos. dominio: https://sensaciones.com (sin / al final). whatsapp: con código de país y solo números, ej. 50255551234. facebook: dirección completa del perfil. indexar: false deja el sitio oculto para Google (útil para una demo). contenido_real: pon true cuando los proyectos y las fotos ya sean los reales.",
+  "dominio": "",
+  "whatsapp": "",
+  "correo": "",
+  "facebook": "",
+  "indexar": true,
+  "contenido_real": false
+}

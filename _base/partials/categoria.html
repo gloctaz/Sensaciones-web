@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es-GT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{META}}">
+  <!-- BORRADOR: quitar esta línea cuando el sitio se publique -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0f0f10">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_GT">
+  <meta property="og:title" content="{{NAME}} | Sensaciones Arquitectura">
+  <meta property="og:description" content="{{META}}">
+  <!-- Al publicar: reemplazar por la dirección completa (https://dominio.com/...) -->
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  <!--FONTS-->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<!-- Página generada por build.py a partir de js/data.js (no editar a mano: cambia data.js y vuelve a correr build.py) -->
+<body data-cat="{{ID}}">
+<!--SPRITE-->
+<a class="skip" href="#grid">Saltar a los proyectos</a>
+
+<div class="page">
+  <header class="topbar">
+    <nav class="nav" aria-label="Principal">
+      <a class="nav-logo" href="index.html" aria-label="Sensaciones, ir al inicio"><img src="img/logo.png" alt="Sensaciones — Arquitectura • Interiorismo" width="250" height="52"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      <ul class="nav-links" id="menu">
+        <li><a href="index.html#servicios">Servicios</a></li>
+        <li><a href="proyectos.html" aria-current="page">Proyectos</a></li>
+        <li><a href="index.html#antes-despues">Antes y después</a></li>
+        <li><a href="index.html#proceso">Proceso</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a class="btn btn-light btn-sm" data-wa="general" href="#">Cotizar <svg class="ic ic-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="stack">
+    <section class="card cat" aria-labelledby="cat-title">
+      <div class="cat-bar">
+        <nav class="crumbs" aria-label="Ruta"><a href="proyectos.html">Proyectos</a><span aria-hidden="true">/</span><b aria-current="page">{{NAME}}</b></nav>
+        <a class="link-u back" href="proyectos.html"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Todas las categorías</a>
+      </div>
+      <div class="cat-title">
+        <h1 class="t-display" id="cat-title">{{NAME}}</h1>
+        <div class="cat-desc"><p>{{DESC}}</p></div>
+      </div>
+      <nav class="tabs" aria-label="Categorías de proyectos">
+{{TABS}}
+      </nav>
+      <div class="pgrid" id="grid">
+{{CARDS}}
+      </div>
+      <div class="cat-end">
+        <p>¿Buscas algo parecido? Cuéntanos tu idea y te asesoramos sin compromiso.</p>
+        <div class="cat-end-links">
+          <a class="btn btn-light btn-sm" data-wa="general" href="#">Cotizar mi proyecto <svg class="ic ic-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+          <a class="link-u" href="{{NEXT_HREF}}">Siguiente: {{NEXT_NAME}} <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-loc">Quetzaltenango, Guatemala</p>
+    <div class="footer-base">
+      <a href="index.html" aria-label="Sensaciones, ir al inicio"><img src="img/logo.png" alt="Sensaciones — Arquitectura • Interiorismo" width="250" height="52" loading="lazy"></a>
+      <small>© 2026 Sensaciones · Arquitectura e Interiorismo</small>
+      <div class="social">
+        <a href="https://www.instagram.com/sensacionesarquitectura/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+        <!--PUB:facebook--><a href="#" aria-label="Facebook"><svg class="ic" aria-hidden="true"><use href="#i-facebook"/></svg></a><!--/PUB:facebook-->
+        <a data-wa="general" href="#" aria-label="WhatsApp"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<div class="wa" id="wa">
+  <div class="wa-note" id="wa-note" role="status" hidden>
+    <p>¿Quieres cotizar tu proyecto? Escríbenos y te respondemos.</p>
+    <button type="button" id="wa-note-close" aria-label="Cerrar aviso"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <a class="wa-btn" id="wa-btn" data-wa="general" href="#" aria-label="Escríbenos por WhatsApp"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg><span>Escríbenos por WhatsApp</span></a>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/categoria.js"></script>
+</body>
+</html>

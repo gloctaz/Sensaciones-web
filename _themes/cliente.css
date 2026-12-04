@@ -1,0 +1,25 @@
+/* ==========================================================================
+   Versión CLIENTE — títulos en Cinzel (serifa clásica, como el logo) + texto en Montserrat
+   (sans geométrica, como «Nuestros servicios» del afiche).
+   Son equivalentes gratuitas: si el cliente tiene sus tipografías exactas,
+   solo hay que cambiar --font-display y --font-body (y cargar sus archivos).
+   ========================================================================== */
+:root {
+  --font-display: "Cinzel", "Trajan Pro", Georgia, serif;
+  --font-body: "Montserrat", system-ui, sans-serif;
+
+  --d-weight: 400;
+  --d-track: 0.09em;
+  --d-lh: 1.14;
+  --d-scale: 1.1;        /* Cinzel es más angosta: se agrandan un poco los títulos */
+  --font-num: "Montserrat", system-ui, sans-serif; /* los números de Cinzel son pequeños: los números grandes van en Montserrat fina */
+  --d-num-weight: 300;
+  --d-h3-weight: 500;
+  --d-h3-track: 0.06em;
+  --hero-em: 8.6;
+  --hero-track: 0.155em;
+  --hero-weight: 400;
+}
+
+/* Cinzel no tiene minúsculas reales: el nombre del proyecto en la ficha se ve en mayúsculas pequeñas. */
+.ficha h3 { text-transform: uppercase; }
