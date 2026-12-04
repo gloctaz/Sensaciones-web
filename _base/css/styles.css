@@ -256,24 +256,16 @@ h1, h2, h3, h4, p { margin: 0; }
 .contact-list .k { color: var(--muted); }
 .contact-list .v { margin-left: auto; font-weight: 500; text-align: right; }
 .contact-list a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 24px; }
-.field { display: flex; flex-direction: column; gap: 8px; }
-.field.full { grid-column: 1 / -1; }
-.field label { font-size: 13px; font-weight: 500; color: var(--soft); }
-.field input, .field select, .field textarea {
-  width: 100%; font: inherit; font-size: 15px; color: var(--text); background: var(--card-2);
-  border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 15px 16px; transition: border-color 0.2s, background-color 0.2s;
-}
-.field textarea { min-height: 128px; resize: vertical; }
-.field select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23a39e96' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; padding-right: 44px; }
-.field input::placeholder, .field textarea::placeholder { color: #7f7a73; }
-.field input:hover, .field select:hover, .field textarea:hover { border-color: rgba(255, 255, 255, 0.2); }
-.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); background: #1d1d1f; }
-.field .err { display: none; font-size: 12px; color: #e8a09a; }
-.field.invalid input, .field.invalid select, .field.invalid textarea { border-color: #e8a09a; }
-.field.invalid .err { display: block; }
-.btn-send { grid-column: 1 / -1; width: 100%; padding: 19px 24px; font-size: 16px; margin-top: 6px; }
-.form-note { grid-column: 1 / -1; font-size: 13px; color: var(--muted); }
+.pick-title { font-size: 15px; color: var(--soft); margin-bottom: 20px; }
+.pick-list { display: grid; gap: 14px; }
+.pick { display: flex; align-items: center; gap: 22px; padding: 26px 28px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255, 255, 255, 0.03); transition: background-color 0.25s, border-color 0.25s, transform 0.3s var(--ease); }
+.pick-n { font-family: var(--font-num, var(--font-display)); font-weight: 200; font-size: calc(var(--d-scale) * 30px); line-height: 1; color: var(--muted); min-width: 2ch; }
+.pick-name { flex: 1; font-size: 17px; font-weight: 600; line-height: 1.35; }
+.pick-ic { width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(242, 239, 234, 0.4); display: grid; place-items: center; flex: none; transition: background-color 0.25s, color 0.25s, border-color 0.25s; }
+.pick-ic .ic { width: 20px; height: 20px; }
+.pick:hover, .pick:focus-visible { background: rgba(255, 255, 255, 0.07); border-color: rgba(255, 255, 255, 0.28); transform: translateY(-2px); }
+.pick:hover .pick-ic, .pick:focus-visible .pick-ic { background: var(--text); color: var(--ink); border-color: var(--text); }
+.pick-note { margin-top: 22px; font-size: 15px; color: var(--muted); }
 
 /* ---------- Pie ---------- */
 .footer { padding: 48px var(--pad) 32px; display: flex; flex-direction: column; gap: 36px; background: var(--card); }
@@ -485,7 +477,8 @@ h1, h2, h3, h4, p { margin: 0; }
   .reviews { grid-template-columns: 1fr; gap: 28px; }
   .faq-wrap { grid-template-columns: 1fr; gap: 32px; }
   .faq-a p { padding-right: 0; }
-  .form-grid { grid-template-columns: 1fr; }
+  .pick { padding: 20px 18px; gap: 16px; }
+  .pick-name { font-size: 16px; }
   .reviews-head { flex-direction: column; align-items: flex-start; gap: 12px; }
   .footer { padding: 40px var(--pad) 32px; }
   .footer-loc { letter-spacing: 0.25em; font-size: 12px; gap: 14px; }

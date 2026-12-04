@@ -253,7 +253,7 @@
         "name": "¿Cómo puedo solicitar una cotización?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Escríbenos por WhatsApp con el botón «Cotiza tu proyecto» o usa el formulario de contacto. Cuéntanos qué necesitas y te respondemos."
+          "text": "Elige tu servicio en la sección «Cotiza tu proyecto» o usa el botón de WhatsApp. Cuéntanos qué necesitas y te respondemos."
         }
       },
       {
@@ -463,7 +463,7 @@
         <!-- POR VALIDAR: respuestas con el cliente -->
         <div class="faq reveal" id="faq" style="--i:1">
           <div class="faq-item open"><h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="a1" id="q1">¿En qué lugares ofrecen sus servicios? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a1" role="region" aria-labelledby="q1"><div><p>Sensaciones Arquitectura está en Quetzaltenango y atiende proyectos en toda Guatemala. Si estás en otro departamento, escríbenos y lo coordinamos.</p></div></div></div>
-          <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a2" id="q2">¿Cómo puedo solicitar una cotización? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a2" role="region" aria-labelledby="q2"><div><p>Escríbenos por WhatsApp con el botón «Cotiza tu proyecto» o usa el formulario de contacto. Cuéntanos qué necesitas y te respondemos.</p></div></div></div>
+          <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a2" id="q2">¿Cómo puedo solicitar una cotización? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a2" role="region" aria-labelledby="q2"><div><p>Elige tu servicio en la sección «Cotiza tu proyecto» o usa el botón de WhatsApp. Cuéntanos qué necesitas y te respondemos.</p></div></div></div>
           <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a3" id="q3">¿Realizan avalúos comerciales de propiedades? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a3" role="region" aria-labelledby="q3"><div><p>Sí. Realizamos avalúos comerciales de bienes inmuebles para que conozcas el valor real de tu propiedad en una compra, venta o inversión.</p></div></div></div>
           <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a4" id="q4">¿Puedo contratar únicamente un servicio específico? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a4" role="region" aria-labelledby="q4"><div><p>Sí. Puedes contratar solo lo que necesitas, por ejemplo planos, una remodelación, un avalúo o tomas con dron.</p></div></div></div>
           <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a5" id="q5">¿Realizan diseño arquitectónico y remodelaciones en Guatemala? <span class="ico"><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic ic-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button></h3><div class="faq-a" id="a5" role="region" aria-labelledby="q5"><div><p>Sí. Diseñamos viviendas y comercios, y renovamos espacios con planos, renders 3D, interiorismo, pintura y acabados.</p></div></div></div>
@@ -485,29 +485,16 @@
           </ul>
         </div>
 
-        <form class="form-grid reveal" id="form" novalidate style="--i:1">
-          <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required><span class="err">Escribe tu nombre.</span></div>
-          <div class="field"><label for="f-tel">WhatsApp</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="+502"></div>
-          <div class="field"><label for="f-servicio">Servicio</label>
-            <select id="f-servicio" name="servicio" required>
-              <option value="">Elige un servicio</option>
-              <option>Diseño arquitectónico e interiorismo</option>
-              <option>Remodelación y renovación de espacios</option>
-              <option>Avalúo de bien inmueble</option>
-              <option>Medición y levantamiento de terreno</option>
-              <option>Pintura y acabados</option>
-              <option>Diseño comercial y rotulación</option>
-              <option>Tomas con dron</option>
-              <option>Planos y renders</option>
-            </select><span class="err">Elige un servicio.</span></div>
-          <div class="field"><label for="f-lugar">Ubicación del inmueble</label><input id="f-lugar" name="lugar" type="text" placeholder="Municipio o zona"></div>
-          <div class="field"><label for="f-area">Área aproximada (m²)</label><input id="f-area" name="area" type="text" inputmode="numeric" placeholder="Ej. 120"></div>
-          <div class="field"><label for="f-fecha">¿Para cuándo?</label>
-            <select id="f-fecha" name="fecha"><option value="">Elige una fecha aproximada</option><option>Lo antes posible</option><option>En 1 a 3 meses</option><option>En 3 a 6 meses</option><option>Solo estoy cotizando</option></select></div>
-          <div class="field full"><label for="f-msg">Mensaje</label><textarea id="f-msg" name="msg" placeholder="Cuéntanos tu idea o qué necesitas valuar"></textarea></div>
-          <button class="btn btn-light btn-send" type="submit"><svg class="ic ic-fill" aria-hidden="true" style="width:20px;height:20px"><use href="#i-whatsapp"/></svg>Enviar por WhatsApp</button>
-          <p class="form-note">Se abrirá WhatsApp con tus datos listos para enviar.</p>
-        </form>
+        <div class="pick-wrap reveal" style="--i:1">
+          <p class="pick-title">Elige el servicio y escríbenos por WhatsApp</p>
+          <ul class="pick-list">
+            <li><a class="pick" data-wa="arquitectura" href="#contacto"><span class="pick-n">01</span><span class="pick-name">Arquitectura y diseño</span><span class="pick-ic"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></span></a></li>
+            <li><a class="pick" data-wa="remodelacion" href="#contacto"><span class="pick-n">02</span><span class="pick-name">Interiorismo y remodelaciones</span><span class="pick-ic"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></span></a></li>
+            <li><a class="pick" data-wa="avaluo" href="#contacto"><span class="pick-n">03</span><span class="pick-name">Avalúos y servicios técnicos</span><span class="pick-ic"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></span></a></li>
+            <li><a class="pick" data-wa="comercial" href="#contacto"><span class="pick-n">04</span><span class="pick-name">Diseño comercial y servicios complementarios</span><span class="pick-ic"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></span></a></li>
+          </ul>
+          <p class="pick-note">¿No sabes cuál elegir? <a class="link-u" data-wa="general" href="#contacto">Escríbenos tu idea</a></p>
+        </div>
       </div>
     </section>
 

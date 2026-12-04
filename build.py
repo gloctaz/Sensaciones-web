@@ -69,7 +69,7 @@ Las tipografías se cargan desde Google Fonts, así que hace falta internet la p
 ## Archivos
 - `css/styles.css` — estilos compartidos. `css/theme.css` — **tipografías y carácter de los títulos** (lo único que cambia entre versiones).
 - `js/data.js` — **todo lo que se edita**: WhatsApp, correo, categorías, proyectos y pares de antes/después.
-- `js/main.js`, `js/proyectos.js`, `js/categoria.js` — comportamiento (deslizador, acordeón, fichas, galería, formulario, botón de WhatsApp).
+- `js/main.js`, `js/proyectos.js`, `js/categoria.js` — comportamiento (deslizador, acordeón, fichas, galería, botones de WhatsApp).
 - `img/` — fotos optimizadas, logo, favicon e imagen para compartir.
 
 ## Para agregar o cambiar un proyecto

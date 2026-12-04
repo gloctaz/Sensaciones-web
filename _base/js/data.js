@@ -249,7 +249,7 @@ window.SENSACIONES = {
   messages: {
     general: "Hola, quiero cotizar un proyecto con Sensaciones.",
     arquitectura: "Hola, quiero cotizar un diseño arquitectónico.",
-    remodelacion: "Hola, quiero cotizar una remodelación.",
+    remodelacion: "Hola, quiero cotizar interiorismo o una remodelación.",
     avaluo: "Hola, quiero solicitar un avalúo de un inmueble.",
     comercial: "Hola, quiero cotizar diseño comercial, rotulación o tomas con dron."
   }

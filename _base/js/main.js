@@ -157,32 +157,4 @@
     if (pairs.length < 2) { prev.hidden = next.hidden = true; }
     render(0);
   }
-
-  /* ---------- Formulario → WhatsApp ---------- */
-  var form = $("#form");
-  if (form) {
-    var field = function (name) { return form.elements[name]; };
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var ok = true;
-      ["nombre", "servicio"].forEach(function (n) {
-        var el = field(n), bad = !el.value.trim();
-        el.closest(".field").classList.toggle("invalid", bad);
-        if (bad && ok) { el.focus(); }
-        if (bad) ok = false;
-      });
-      if (!ok) return;
-      var parts = ["Hola, soy " + field("nombre").value.trim() + ". Quiero cotizar: " + field("servicio").value + "."];
-      if (field("lugar").value.trim()) parts.push("Ubicación: " + field("lugar").value.trim());
-      if (field("area").value.trim()) parts.push("Área aproximada: " + field("area").value.trim() + " m²");
-      if (field("fecha").value) parts.push("Para cuándo: " + field("fecha").value);
-      if (field("tel").value.trim()) parts.push("Mi WhatsApp: " + field("tel").value.trim());
-      if (field("msg").value.trim()) parts.push("\n" + field("msg").value.trim());
-      var w = window.open(waUrl(parts.join("\n")), "_blank", "noopener");
-      if (!w) window.location.href = waUrl(parts.join("\n"));
-    });
-    form.addEventListener("input", function (e) {
-      var f = e.target.closest(".field"); if (f) f.classList.remove("invalid");
-    });
-  }
 })();
